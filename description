@@ -1,0 +1,1 @@
+"Designed a personalized news feed engine in MySQL featuring behavioral scoring algorithms, topic affinity modeling, trending detection, churn analysis, and cold-start handling — using window functions, CTEs, and weighted aggregations across 4 normalized tables."
